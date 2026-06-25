@@ -20,4 +20,4 @@ This repository documents the architecture and maintenance of a Proxmox VE-based
 * **Traffic Control:** Planned deployment of OPNsense for firewall/routing, supplemented by DNS-level filtering via Pi-hole.
 
 
-> *Visual representation of the network provided in **Homelab - June 2026.drawio**
+*Visual representation of the network provided in **Homelab - June 2026.drawio**
