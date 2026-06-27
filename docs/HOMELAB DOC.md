@@ -43,4 +43,6 @@ Proxmox VE performs ZSTD snapshots of all containers and VMs daily at 21:00. The
 - [ ] Deploy OPNsense firewall for inter-VLAN routing
 - [ ] Configure Nextcloud for self-hosted cloud storage
 - [ ] Integrate Kali Linux VM for security experimentation
+- [ ] Reconfigure and enable VLANs
+- [ ] Install Uptime Kuma on an LXC container
 - [x] Automate zstd backup jobs on USB-500GB
