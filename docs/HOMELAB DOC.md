@@ -13,7 +13,7 @@ A virtualized environment utilizing Proxmox VE to manage network security, self-
 | Drive | Description | Capacity | Purpose |
 | :--- | :--- | :--- | :--- |
 | USB-512GB | 512 GB HDD via USB 3.0 SATA adapter | 512GB | Productivity and Security (Wazuh SIEM, OpenVAS) |
-| USB-640GB | 640 GB HDD via USB 3.0 SATA adapter | 640GB | Personal Media Library and NextCloud drive |
+| USB-640GB | 640 GB HDD via USB 3.0 SATA adapter | 640GB | Personal Media Library |
 | USB-500GB | 500 GB HDD via USB 3.0 SATA adapter | 500GB | Backups (zstd, Uptime Kuma, recovery images) |
 
 ## Service Stack
