@@ -19,7 +19,7 @@ A virtualized environment utilizing Proxmox VE to manage network security, self-
 ## Service Stack
 *   **Security and Monitoring**: Wazuh SIEM
 *   **Network Services**: Pi-hole (DNS-level ad-blocking)
-*   **Self-Hosted Applications**: Jellyfin (media streaming), Nextcloud (Private cloud storage)
+*   **Self-Hosted Applications**: Jellyfin (media streaming)
 
 ## Network Configuration and Security
 *   **VLAN Strategy**: Implementing network segmentation via VLANs to enforce a Principle of Least Privilege, containing potential threats within specific VLANs.
@@ -41,7 +41,6 @@ Proxmox VE performs ZSTD snapshots of all containers and VMs daily at 21:00. The
 
 ## Next Steps
 - [ ] Deploy OPNsense firewall for inter-VLAN routing
-- [x] Configure Nextcloud for self-hosted cloud storage
 - [ ] Integrate Kali Linux VM for security experimentation
 - [ ] Reconfigure and enable VLANs
 - [ ] Install Uptime Kuma on an LXC container
