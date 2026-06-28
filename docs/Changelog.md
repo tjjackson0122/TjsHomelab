@@ -1,9 +1,13 @@
 # 2026-06-27
 ### Added
+Installed NextCloud on a VM, with the USB-640GB drive as the main drive for cloud storage.
+
+# 2026-06-27
+### Added
 - Setup zstd daily backups, keeping two daily backups for redundancy. The backups will keep snapshots of all LXC containers and virtual machines.
   
 ### Removed
-- Removed HOMELAB DOC.pdf, in favor of HOMELAB DOC.docx to keep the file editable, while keeping formatting.
+- Removed HOMELAB DOC.pdf, in favor of HOMELAB DOC.md to keep the file editable, while keeping formatting.
   
 
 ## 2026-06-25
