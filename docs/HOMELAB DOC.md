@@ -45,4 +45,5 @@ Proxmox VE performs ZSTD snapshots of all containers and VMs daily at 21:00. The
 - [ ] Integrate Kali Linux VM for security experimentation
 - [ ] Reconfigure and enable VLANs
 - [ ] Install Uptime Kuma on an LXC container
+- [ ] Configure custom domains using Nginx Proxy Manager
 - [x] Automate zstd backup jobs on USB-500GB
