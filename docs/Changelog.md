@@ -1,6 +1,11 @@
 # 2026-06-27
+### Changed
+- Deprecated Nextcloud deployment in favor of native SMB/Samba Share.
+- Transitioned storage access from web-based cloud interface to direct network share to reduce latency and improve responsiveness
+
+# 2026-06-27
 ### Added
-Installed NextCloud on a VM, with the USB-640GB drive as the main drive for cloud storage.
+~~Installed NextCloud on a VM, with the USB-640GB drive as the main drive for cloud storage.~~
 
 # 2026-06-27
 ### Added
