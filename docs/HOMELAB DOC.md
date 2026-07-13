@@ -7,6 +7,7 @@ A virtualized environment utilizing Proxmox VE to manage network security, self-
 *   **Host Hardware**: Dell Latitude 7390 (`proxmox-node-a`)
 *   **Management Console**: Custom-built desktop (`TjsPC`)
 *   **Networking**: TP-LINK TL-SG108E managed switch, utilizing VLAN segmentation.
+*   **Routing**: Netgear R8000 (FreshTomato) as router-on-a-stick, providing inter-VLAN routing off the L2-only SG108E and serving as a secondary AP.
 
 ## Storage Architecture
 
@@ -40,7 +41,7 @@ Proxmox VE performs ZSTD snapshots of all containers and VMs daily at 21:00. The
 *   **Storage**: Samba, Backup Management
 
 ## Next Steps
-- [ ] Deploy OPNsense firewall for inter-VLAN routing
+- [x] Deploy router for inter-VLAN routing (Netgear R8000 running FreshTomato, replacing planned OPNsense deployment — see docs/CHANGELOG.md 2026-07-13)
 - [ ] Integrate Kali Linux VM for security experimentation
 - [ ] Reconfigure and enable VLANs
 - [ ] Install Uptime Kuma on an LXC container
