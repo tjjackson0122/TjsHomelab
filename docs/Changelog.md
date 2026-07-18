@@ -1,3 +1,14 @@
+#2026-07-18
+## Added
+- Deployed VLANs on TL-SG108E switch, separating traffic into two VLANs:
+  VLAN 10 - Management (Port 2 and 3, future proxmox nodes will be in ports 4 and 5)
+  VLAN 20 - Clients (Port 7 and 8)
+  (Port 1 is tagged on both VLANs for internet access)
+
+## Changed
+- Originally planned to setup the FreshTomato router for inter-vlan rules, but I cannot setup VLANs on the FreshTomato page since the VLANs only apply to physical ports on the FreshTomato router, not on the switch. I can't configure inter-vlan rules on the switch, since it's only Layer 2. An alternate solution may be found later on, but for now, the task wil be striked out until I find a better solution, or until I need inter-vlan rules for something specific.
+
+
 # 2026-07-13
 ### Added
 - Deployed Netgear R8000 (Broadcom BCM4709A0) flashed with FreshTomato (K26ARM7/SDK7, r2022.3+) to serve as router-on-a-stick for inter-VLAN routing, since the TP-Link SG108E is L2-only.
