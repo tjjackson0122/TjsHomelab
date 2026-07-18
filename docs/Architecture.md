@@ -38,8 +38,6 @@ Port 8: PS5
 Design Principle
 
 - Management interfaces isolated from client devices
-- Default deny between VLAN, unless specified by firewall rules
-- Internet access allowed where required
 - Centralized monitoring through Wazuh
 
 
