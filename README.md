@@ -5,15 +5,15 @@ This repository documents the architecture and maintenance of a Proxmox VE-based
 **Infrastructure Architecture**
 * **Primary Host**: Dell Latitude 7390 running Proxmox VE.
 
-* **Network Topology:** Managed via TP-Link TL-SG108E switch (L2-only); VLAN segmentation in progress to establish security zones (Management, Servers, Clients).
+* **Network Topology:** Managed via TP-Link TL-SG108E switch (L2-only); VLAN segmentation is in two separate VLANs, separating client and management devices.
 
 * **Storage:** Tiered external storage array (USB 3.0/SATA) managed for media hosting, backups, and security log indexing.
 
 **Security & Monitoring**
 * **Observability:** Wazuh SIEM implementation with automated Slack alerting for critical-level security events.
 
-* **Traffic Control:** Inter-VLAN routing via Netgear R8000 (FreshTomato, router-on-a-stick), supplemented by DNS-level filtering via Pi-hole. OPNsense deployment deprioritized — the R8000 fulfills the routing role without requiring a second Proxmox node.
+* **Traffic Control:** VLAN segmentation via TL-SG108E,  supplemented by DNS-level filtering via Pi-hole. 
   
 Visual representation of the network provided in **Homelab - June 2026.drawio**
 
-**A Note on AI-Assisted Development:** Portions of this project's research, troubleshooting, and documentation were developed with the assistance of various AI tools. AI was used to accelerate research, troubleshoot configuration issues, and help draft/organize documentation — all hands-on implementation, testing, and verification were performed independently.
+**Note: AI is no longer used within the configuration process of the homelab on and after July 15th, 2026. Configuration relies on existing documentation and web research.
