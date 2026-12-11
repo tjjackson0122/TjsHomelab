@@ -9,8 +9,6 @@ This repository documents the architecture and maintenance of a Proxmox VE-based
 
 **Security & Monitoring**
 
-* **Observability:** Wazuh SIEM implementation with automated Slack alerting for critical-level security events.
-
 * **Traffic Control:** DNS-level filtering via Pi-hole. 
   
 Visual representation of the network provided in **Homelab - June 2026.drawio**
