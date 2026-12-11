@@ -1,3 +1,12 @@
+#2026-12-10
+## Changed
+- Changed the README, Architecture, and HOMELAB DOC docs, which used outdated information. VLANs couldn't be used on the TL switch due to it being an L2 switch and lacking inter-vlan routing, so I'll still have to find a different solution.
+- Wazuh SIEM went offline about 6 months ago, I'll have to find out why, possibly due to the previous FT router going offline.
+- Netgear R8000 router is offline, due to main Verizon ISP Router being faster in edge cases, including download speeds and latency.
+- Currently, the only services online is the Pi-hole LXC container, and the Samba share with my management/personal desktop PC.
+- AI Usage: I'm attempting to continue to not rely on AI for this homelab, including configuration of deployment of different planned services (see HOMELAB DOC.md). I'll likely rely on online tutorials and articles, including existing instructions and documentation for different services.
+  
+
 #2026-07-18
 ## Added
 - Deployed VLANs on TL-SG108E switch, separating traffic into two VLANs:
