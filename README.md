@@ -10,7 +10,5 @@ This repository documents the architecture and maintenance of a Proxmox VE-based
 **Security & Monitoring**
 
 * **Traffic Control:** DNS-level filtering via Pi-hole. 
-  
-Visual representation of the network provided in **Homelab - June 2026.drawio**
 
 **Note**: AI is no longer used within the configuration process of the homelab on and after July 15th, 2026. Configuration relies on existing documentation and web research.
