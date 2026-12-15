@@ -1,3 +1,10 @@
+# 2026-12-15
+## Fixed
+- Automatic backups had job errors due to one of the network bridges not existing for one of the previous VMs setup (either deprecated Wazuh-SIEM or OPN-sense firewall), so I set up a different backup job to only backup currently running services (currently only Pi-hole).
+
+## Changed
+- Setup automatic updates to run every day at 2:00AM via unattended-upgrades package, and send emails on job completion.
+
 # 2026-12-10
 ## Changed
 - Changed the README, Architecture, and HOMELAB DOC docs, which used outdated information. VLANs couldn't be used on the TL switch due to it being an L2 switch and lacking inter-vlan routing, so I'll still have to find a different solution.
